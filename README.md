@@ -4,6 +4,8 @@ An animated, comic-book style map of tourists in each of Spain's autonomous comm
 
 ![map](output/spain_comic_map.gif)
 
+There's also an [MP4 version](output/spain_comic_map.mp4) for Instagram, since it doesn't play GIFs.
+
 Three regions (Cataluña, Andalucía and Madrid) took 46% of Spain's 153M tourists in 2025.
 
 ## Data
