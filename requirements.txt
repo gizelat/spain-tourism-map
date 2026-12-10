@@ -1,0 +1,8 @@
+pandas
+geopandas
+matplotlib
+numpy
+requests
+certifi
+pillow
+shapely

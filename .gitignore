@@ -1,0 +1,5 @@
+__pycache__/
+.ipynb_checkpoints/
+*.ttf
+ine_ca_bundle.pem
+.DS_Store
